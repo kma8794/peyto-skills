@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "peyto-java",
+  "version": "1.0.0",
+  "description": "Java coding preferences and examples for writing and reviewing Java."
+}

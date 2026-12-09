@@ -1,0 +1,14 @@
+{
+  "name": "peyto-skills",
+  "owner": {
+    "name": "kma8794"
+  },
+  "description": "My personal skills for working with coding agents.",
+  "plugins": [
+    {
+      "name": "peyto-agent-rules",
+      "source": "./plugins/peyto-agent-rules",
+      "description": "Confirm requests, explain issues simply, and turn discussions into clear artifacts."
+    }
+  ]
+}
