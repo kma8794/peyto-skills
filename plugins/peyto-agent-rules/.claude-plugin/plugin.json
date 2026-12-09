@@ -1,0 +1,8 @@
+{
+  "name": "peyto-agent-rules",
+  "version": "1.4.1",
+  "author": {
+    "name": "kma8794"
+  },
+  "description": "Confirm requests, explain issues simply, and turn discussions into clear artifacts."
+}

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "peyto-agent-rules",
+  "version": "1.4.1",
+  "description": "Confirm requests, explain issues simply, and turn discussions into clear artifacts."
+}

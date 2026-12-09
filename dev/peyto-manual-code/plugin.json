@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "peyto-manual-code",
+  "version": "1.0.0",
+  "description": "Work through pull request feedback one item at a time under your direction."
+}

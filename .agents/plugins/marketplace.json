@@ -1,0 +1,20 @@
+{
+  "name": "peyto-skills",
+  "interface": {
+    "displayName": "peyto-skills"
+  },
+  "plugins": [
+    {
+      "name": "peyto-agent-rules",
+      "source": {
+        "source": "local",
+        "path": "./plugins/peyto-agent-rules"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
